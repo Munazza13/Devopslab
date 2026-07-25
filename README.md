@@ -7,7 +7,7 @@
 .ͼ1 .cm-content {margin: 0; flex-grow: 2; flex-shrink: 0; display: block; white-space: pre; word-wrap: normal; box-sizing: border-box; min-height: 100%; padding: 4px 0; outline: none;}
 .ͼ1 .cm-lineWrapping {white-space: pre-wrap; white-space: break-spaces; word-break: break-word; overflow-wrap: anywhere; flex-shrink: 1;}
 .ͼ2 .cm-content {caret-color: black;}
-.ͼ3 .cm-content {caret-color: white;}
+.ͼ3 .cm-content {caret-color: white;
 .ͼ1 .cm-line {display: block; padding: 0 2px 0 6px;}
 .ͼ1 .cm-layer > * {position: absolute;}
 .ͼ1 .cm-layer {position: absolute; left: 0; top: 0; contain: size style;}
